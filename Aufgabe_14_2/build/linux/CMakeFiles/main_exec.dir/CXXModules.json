@@ -1,0 +1,32 @@
+{
+	"modules" : {},
+	"references" : 
+	{
+		"employee" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/employee.pcm"
+		},
+		"manager" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/manager.pcm"
+		},
+		"worker" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/worker.pcm"
+		}
+	},
+	"usages" : 
+	{
+		"manager" : 
+		[
+			"employee"
+		],
+		"worker" : 
+		[
+			"employee"
+		]
+	}
+}

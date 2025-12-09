@@ -1,0 +1,2 @@
+C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_13/build/linux/CMakeFiles/edit_cache.dir
+C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_13/build/linux/CMakeFiles/rebuild_cache.dir

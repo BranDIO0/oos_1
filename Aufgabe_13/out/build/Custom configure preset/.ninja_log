@@ -1,0 +1,22 @@
+# ninja log v6
+266	1298	7667692023888155	CMakeFiles/MathDemo.dir/Manager.cpp.obj	53cd8d604bb79d8a
+200	257	7667692023222130	CMakeFiles/MathDemo.dir/CXX.dd	a28d5e0fe2e7fe27
+2	180	7667690297675338	CMakeFiles/MathDemo.dir/Employee.cpp.obj.ddi	252e6e95140071b7
+200	257	7667692023222130	CMakeFiles/MathDemo.dir/Worker.cpp.obj.modmap	a28d5e0fe2e7fe27
+200	257	7667692023222130	C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_13/out/build/Custom configure preset/CMakeFiles/MathDemo.dir/CXXModules.json	a28d5e0fe2e7fe27
+200	257	7667692023222130	CMakeFiles/MathDemo.dir/Manager.cpp.obj.modmap	a28d5e0fe2e7fe27
+200	257	7667692023222130	CMakeFiles/MathDemo.dir/Employee.cpp.obj.modmap	a28d5e0fe2e7fe27
+269	1297	7667692023911192	CMakeFiles/MathDemo.dir/main.cpp.obj	e5ee202f724dc72
+1298	1403	7667692034198466	MathDemo.exe	bf74c1eb24af05b2
+242	1265	7667690300023550	CMakeFiles/MathDemo.dir/Worker.cpp.obj	2415612fc9692d37
+20	200	7667692021426991	CMakeFiles/MathDemo.dir/Manager.cpp.obj.ddi	aa01a6cc6288c4eb
+24	199	7667692021469784	CMakeFiles/MathDemo.dir/main.cpp.obj.ddi	34e17c340dc135d5
+200	257	7667692023222130	CMakeFiles/MathDemo.dir/main.cpp.obj.modmap	a28d5e0fe2e7fe27
+6	180	7667690297705339	CMakeFiles/MathDemo.dir/Worker.cpp.obj.ddi	2ca3eef572ee2628
+238	1262	7667690300023550	CMakeFiles/MathDemo.dir/Employee.cpp.obj	4b42df1f9f2ed761
+45	132	7668805215697840	CMakeFiles/MathDemo.dir/CXX.dd	a28d5e0fe2e7fe27
+45	132	7668805215697840	C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_13/out/build/Custom configure preset/CMakeFiles/MathDemo.dir/CXXModules.json	a28d5e0fe2e7fe27
+45	132	7668805215697840	CMakeFiles/MathDemo.dir/Employee.cpp.obj.modmap	a28d5e0fe2e7fe27
+45	132	7668805215697840	CMakeFiles/MathDemo.dir/Manager.cpp.obj.modmap	a28d5e0fe2e7fe27
+45	132	7668805215697840	CMakeFiles/MathDemo.dir/Worker.cpp.obj.modmap	a28d5e0fe2e7fe27
+45	132	7668805215697840	CMakeFiles/MathDemo.dir/main.cpp.obj.modmap	a28d5e0fe2e7fe27

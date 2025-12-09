@@ -1,0 +1,16 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\employee_modules.dir\\Employee.ixx.obj",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "employee",
+          "source-path": "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/Employee.ixx"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

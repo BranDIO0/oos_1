@@ -1,0 +1,42 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset",
+	"dir-cur-src" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14",
+	"dir-top-bld" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset",
+	"dir-top-src" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset/CMakeFiles/MathDemo.dir",
+	"sources" : 
+	{
+		"CMakeFiles/MathDemo.dir/Employee.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/Employee.cpp"
+		},
+		"CMakeFiles/MathDemo.dir/Manager.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/Manager.cpp"
+		},
+		"CMakeFiles/MathDemo.dir/Worker.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/Worker.cpp"
+		},
+		"CMakeFiles/MathDemo.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/main.cpp"
+		}
+	}
+}

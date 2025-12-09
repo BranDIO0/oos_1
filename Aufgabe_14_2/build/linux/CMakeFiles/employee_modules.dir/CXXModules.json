@@ -1,0 +1,49 @@
+{
+	"modules" : 
+	{
+		"employee" : 
+		{
+			"bmi" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux/CMakeFiles/employee_modules.dir/employee.pcm",
+			"is-private" : false
+		},
+		"manager" : 
+		{
+			"bmi" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux/CMakeFiles/employee_modules.dir/manager.pcm",
+			"is-private" : false
+		},
+		"worker" : 
+		{
+			"bmi" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux/CMakeFiles/employee_modules.dir/worker.pcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"employee" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/employee.pcm"
+		},
+		"manager" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/manager.pcm"
+		},
+		"worker" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/employee_modules.dir/worker.pcm"
+		}
+	},
+	"usages" : 
+	{
+		"manager" : 
+		[
+			"employee"
+		],
+		"worker" : 
+		[
+			"employee"
+		]
+	}
+}

@@ -1,0 +1,17 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\main_exec.dir\\main.cpp.obj",
+      "requires": [
+        {
+          "logical-name": "manager"
+        },
+        {
+          "logical-name": "worker"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

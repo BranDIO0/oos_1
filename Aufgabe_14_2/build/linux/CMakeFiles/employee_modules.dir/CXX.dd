@@ -1,0 +1,10 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/employee_modules.dir/Manager.ixx.obj | CMakeFiles/employee_modules.dir/manager.pcm: dyndep | CMakeFiles/employee_modules.dir/employee.pcm
+  restat = 1
+
+build CMakeFiles/employee_modules.dir/Employee.ixx.obj | CMakeFiles/employee_modules.dir/employee.pcm: dyndep
+  restat = 1
+
+build CMakeFiles/employee_modules.dir/Worker.ixx.obj | CMakeFiles/employee_modules.dir/worker.pcm: dyndep | CMakeFiles/employee_modules.dir/employee.pcm
+  restat = 1
+

@@ -1,0 +1,21 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "new": "cpp",
+        "iosfwd": "cpp",
+        "string": "cpp",
+        "array": "cpp",
+        "string_view": "cpp",
+        "initializer_list": "cpp",
+        "span": "cpp",
+        "iomanip": "cpp",
+        "memory": "cpp",
+        "format": "cpp",
+        "istream": "cpp",
+        "functional": "cpp",
+        "text_encoding": "cpp",
+        "typeinfo": "cpp"
+    },
+    "cmake.sourceDirectory": "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_13"
+}

@@ -1,0 +1,3 @@
+-x c++-module
+-fmodule-output=CMakeFiles/employee_modules.dir/manager.pcm
+-fmodule-file=employee=CMakeFiles/employee_modules.dir/employee.pcm

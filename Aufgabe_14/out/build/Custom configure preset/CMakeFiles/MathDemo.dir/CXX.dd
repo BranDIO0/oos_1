@@ -1,0 +1,9 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/MathDemo.dir/main.cpp.obj: dyndep
+
+build CMakeFiles/MathDemo.dir/Employee.cpp.obj: dyndep
+
+build CMakeFiles/MathDemo.dir/Worker.cpp.obj: dyndep
+
+build CMakeFiles/MathDemo.dir/Manager.cpp.obj: dyndep
+

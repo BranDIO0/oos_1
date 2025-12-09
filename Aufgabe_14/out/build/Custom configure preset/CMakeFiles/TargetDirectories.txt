@@ -1,0 +1,3 @@
+C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset/CMakeFiles/MathDemo.dir
+C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset/CMakeFiles/edit_cache.dir
+C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14/out/build/Custom configure preset/CMakeFiles/rebuild_cache.dir

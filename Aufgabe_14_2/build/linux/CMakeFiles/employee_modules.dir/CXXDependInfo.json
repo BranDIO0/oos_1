@@ -1,0 +1,52 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/employee_modules.dir/Employee.ixx.obj" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/Employee.ixx",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/employee_modules.dir/Manager.ixx.obj" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/Manager.ixx",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/employee_modules.dir/Worker.ixx.obj" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/Worker.ixx",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux",
+	"dir-cur-src" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2",
+	"dir-top-bld" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux",
+	"dir-top-src" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/build/linux/CMakeFiles/employee_modules.dir",
+	"sources" : {}
+}

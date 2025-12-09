@@ -1,0 +1,21 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\employee_modules.dir\\Manager.ixx.obj",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "manager",
+          "source-path": "C:/Users/Jan/Documents/Programmieren/VSCode/Aufgabe_14_2/Manager.ixx"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "employee"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
